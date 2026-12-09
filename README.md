@@ -19,7 +19,52 @@ Extract the zip anywhere and run ProjectSunCollector.exe from the extracted fold
 - Hamachi (or ZeroTier, Radmin VPN): the host opens an open lobby; the others type the host's Hamachi address followed by :27650 (for example 25.61.120.33:27650) in the code field and press ENTER. Allow the game on public networks in the Windows firewall.
 - Matchmaking server: one person runs SunCollectorServer.exe (TrazynServer.exe in Demo 1.6, it still works with 1.7) with UDP port 27640 forwarded on their router; everyone writes that-address:27640 in the SERVER screen and presses CONNECT. Then codes and the lobby list work over the internet.
 
-## What's new in Demo 1.9
+## What's new in Demo 1.9.9
+
+**A new faction: The Infestation (the Swarm).** Spiders and beetles from somewhere else, altered into something that should not exist. Four playable units, from rank I to III, each a creature sculpted in Blender with procedural legs that step in alternating groups, heads and mandibles that follow the aim, and claws in the attacks:
+
+- Sciamante (rank I): a spider the size of a dog, two hooks for front legs, eight black eyes. Cheap, melee only, dangerous in packs.
+- Artigliante (rank II): an armoured six-legged spider with two huge bone scythes.
+- Sputacido (rank III): an altered bombardier beetle. The tip of its abdomen, folded over its back, is a mortar barrel that lobs burning purple bile in an arc.
+- Predone (rank III): the elite. It rises on its hind legs, a hunched biped predator with two great scythes.
+
+The Swarm fights as one: with B a creature links to a node of higher rank (Coeso / Istinto), the pack gets the Swarm bonus, links follow the flags (Z, X, H, N) and in 5 vs 5 the fallen are reborn near their node. Their weapons are alive: they regenerate instead of reloading. They have their own research tab, their own voices (steps, chittering, hissing, attack shrieks, death cries) and black-purple blood.
+
+**The arsenal rebuilt.** Most infantry weapons are new models made in Blender at real scale, and every weapon now has a manufacturer (Zeughaus, Haus Eisenbart, Sylvaren, Lichtenau, Hammerwerk, Vanguard, Vrepighs, Solano):
+
+- Kingship: Pistola da Fanteria, Pistola and Fucile ad Impulsi (standard and high power, with extra cells wired in), Fucile Automatico Standard, Fucile a Pompa da Fanteria (pump and shell-by-shell reload), Fucile ad Impulsi di Precisione, Fucile al Plasma, Fucile a Fusione (a beam of fire), Lanciafiamme Standard light and heavy with the fuel backpack, Lanciagranate Standard (single, automatic and heavy), Heavy MG-84 with its belt box, Revolver Standard and Pesante, the .50 Pistola a Proiettili Pesanti.
+- Vanguard Armors: Fucile a Proiettili Pesanti, Fucile ad Impulsi Vanguard (swappable battery, glowing capacitors), Fucile a Pompa Vanguard, the ultra-heavy machine gun held from above at the hip; Konrad's rifle in the colours of the Ordo.
+- Vrepighs: the Pighcib's wide-bore arquebus, now huge.
+- Heavy weapons are held at the hip or on the shoulder.
+- Old duplicate weapons are gone; in your profile they turn into the new ones on their own.
+- Rarity goes up to 10 levels: Common, Uncommon, Rare, Epic, Heroic, Celestial, Artifact, Legendary, Demonic, Divine.
+
+**Units and balance.**
+
+- The Courier's League Security takes the place of the Collegio Cadet in the Kingship.
+- Konrad goes to rank VII, like his rank of Landmeister, with stronger stats.
+- The Meatshield starts with a scrap pistol and a lead pipe; pike and scrap rifle are unlocked.
+- Time to kill +20% for every unit; new resistances (Vrepighs weak to nature, the Ordo Domus Humilitatis with its own defences).
+- The Feral Pig is more beast, with long claws, rags and its own animations; Vrepighs as big as they should be.
+
+**INCURSIONE PROFONDA (Deep Incursion).** A new 20-minute survival run, room after room, with automatic weapons that evolve, Vrepighs that shoot back and bosses. It ends when the sun falls. A full run pays about 20k energy.
+
+**Vs Bot.**
+
+- Two new maps: Piana di Grauvel (open plain) and Fonderia di Kessel (narrow and vertical). Every battle gets a random map, the same for the whole squad online.
+- Smarter bots: they remember the last contact and search the map block by block, starting from where an enemy is most likely to be, and they look around while searching. They no longer get stuck on the trench walls.
+- Readable fights: tracers you can see from far away with a fading trail from the barrel to the impact, a kill feed in the top right (who killed whom, with what), and bullet holes, blood and scorch marks that stay for the whole match.
+- Real craters dug into the ground, no more void beyond the map borders.
+
+**Menus.** Deployment in three steps (mode, squad, then the queues you can enter); the shop sells garage expansions (+5 slots, at a rising price).
+
+Demo 1.9.9 uses a new network protocol (the map travels with the squad): everyone in the squad has to update to 1.9.9 to play together.
+
+## Older versions
+
+The notes below describe the old demos as they were released. Demo 1.6 and older still used the old Warhammer 40,000 names and file names (ProjectTrazyn.exe, TrazynServer.exe). In the new versions factions, units and gear have their own The Sun's Darkest Hours names (Vrepighs, Vanguard Armors, Kingship...).
+
+### What's new in Demo 1.9
 
 **A new look for every faction.** The characters are no longer built by the engine out of blocks and procedural shapes: every body is now a real 3D model made in Blender, with baked PBR textures (colour, normal map, roughness).
 
@@ -74,10 +119,6 @@ Extract the zip anywhere and run ProjectSunCollector.exe from the extracted fold
 - A HUD equipment bar with item icons and a preview of the weapon in hand.
 
 Demo 1.9 uses a new network protocol (units now carry their looks and the new slots): everyone in the squad has to update to 1.9 to play together.
-
-## Older versions
-
-The notes below describe the old demos as they were released. Demo 1.6 and older still used the old Warhammer 40,000 names and file names (ProjectTrazyn.exe, TrazynServer.exe). In the new versions factions, units and gear have their own The Sun's Darkest Hours names (Vrepighs, Vanguard Armors, Kingship...).
 
 ### What's new in Demo 1.8
 
