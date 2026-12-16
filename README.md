@@ -19,7 +19,56 @@ Extract the zip anywhere and run ProjectSunCollector.exe from the extracted fold
 - Hamachi (or ZeroTier, Radmin VPN): the host opens an open lobby; the others type the host's Hamachi address followed by :27650 (for example 25.61.120.33:27650) in the code field and press ENTER. Allow the game on public networks in the Windows firewall.
 - Matchmaking server: one person runs SunCollectorServer.exe (TrazynServer.exe in Demo 1.6, it still works with 1.7) with UDP port 27640 forwarded on their router; everyone writes that-address:27640 in the SERVER screen and presses CONNECT. Then codes and the lobby list work over the internet.
 
-## What's new in Demo 1.9.9
+## What's new in Demo 1.9.9.9
+
+**A new look.** The whole game got darker and heavier: a brown fog, low saturation, harder contrast and deeper blacks, on top of a new renderer pass (AgX tone mapping, soft realistic shadows, screen-space reflections, multi-bounce ambient occlusion, specular anti-aliasing). Walls are now made of real photographic materials: rusted corrugated iron, soot-stained factory bricks, mossy stone, old weathered planks in the trenches.
+
+**Shooting that hits.** Gunshots are rebuilt in layers (the crack near you, the boom far away, the echo of heavy weapons), with a fuller muzzle flash.
+
+- Impacts depend on what you hit: dirt plumes and clods on earth, dust on stone and concrete, sparks and a metallic ring on iron, splinters on wood, and ricochets.
+- Hits on bodies: dark blood, sparks on armour, purple bile from the Swarm, and the target flinches.
+- Slow, glowing shots (laser bolts, plasma and gravity orbs, rockets) light up the walls and the floor they fly past, in their own colour.
+
+**Vs Bot: four maps, all dressed.**
+
+- New map: Scalo di Tiefenbahn, a ruined railway yard with its tunnels.
+- Trincee di Solemnace: real sandbags, plank-lined trench walls, a stone farmhouse in no man's land, a trench train at the base, the fallen of the last assault between the craters.
+- Piana di Grauvel: stone walls, a chapel graveyard with leaning tombstones and a headless angel, the gutted village church on the horizon.
+- Fonderia di Kessel: brick buildings, a corrugated-iron shed, real machinery, a steam hammer, a boiler, scaffolding and crucibles.
+- Over 100 scanned and modelled props scattered on every map (crates, barrels, wrecks, rubble, dead trees...).
+- Sound of the battlefield: wind, distant artillery and machine guns, creaking and dripping, quieter while you are fighting.
+- Ground that matches what you see: crater rims really give cover, feet and bullets follow the dunes, no more units floating over the edges.
+- No more camping: after 60 seconds without a fight everyone's position is revealed (X-ray), and you can stay at most 10 seconds in your own base.
+- Leaving a battle no longer ends it: your squad goes on with the AI and you get the result at the end, online too. When only bots are left the match runs at x10.
+- Upkeep, like World of Tanks: repairs and ammunition are paid after each battle; insurance covers your gear.
+
+**Melee rebuilt.** Rock-paper-scissors between the three attacks (fast beats heavy, heavy beats normal, normal beats fast), timings per weapon in the style of For Honor, no more spamming. Your melee skill makes every swing faster or slower. Holding a two-handed firearm in melee halves your capabilities. Blows go where you look, even down at your feet.
+
+**New units and gear.**
+
+- Ordo Domus Humilitatis: the rank III castes (Schildknappe, Novize, Akoleth) and the Fratelli Serventi, who never passed the Trascrizione and fight in human armour (Knecht, Halbbruder, Büchsenmeister), with 10 new weapons.
+- The Swarm's attachments: some creatures enter the field with their own pack, which follows the leader's flags; when the leader dies you take control of one of them. Online too.
+- 16 pieces of field equipment: smoke grenades, sandbags, bandages, flare pistol, barbed wire, binoculars, war horn, bear trap, rolling barrel and more.
+- Vrepigh weapons rebuilt from chewed scrap, welded and bolted, plus new experimental ones (harpoon that drags the target to you, nail gun, rivet cannon...).
+- Research: at least 4 items per character before the next one.
+
+**Menus.**
+
+- The garage is rebuilt in the style of World of Tanks: rank, big stats, loadout slots with rarity colours, barracks at the bottom, a big BATTLE button.
+- Armoury and Codex are now full pages.
+- Customization has slot cards and a side-by-side comparison with what you are wearing.
+- Saved squads, entry order with arrows.
+- A new main screen with PLAY always in view.
+- The interface scales with the resolution (70-140% in Options -> Video).
+- Your squadmates can join a Vs Bot battle that has already started.
+
+Demo 1.9.9.9 is not compatible online with 1.9.9: everyone in the squad has to update.
+
+## Older versions
+
+The notes below describe the old demos as they were released. Demo 1.6 and older still used the old Warhammer 40,000 names and file names (ProjectTrazyn.exe, TrazynServer.exe). In the new versions factions, units and gear have their own The Sun's Darkest Hours names (Vrepighs, Vanguard Armors, Kingship...).
+
+### What's new in Demo 1.9.9
 
 **A new faction: The Infestation (the Swarm).** Spiders and beetles from somewhere else, altered into something that should not exist. Four playable units, from rank I to III, each a creature sculpted in Blender with procedural legs that step in alternating groups, heads and mandibles that follow the aim, and claws in the attacks:
 
@@ -59,10 +108,6 @@ The Swarm fights as one: with B a creature links to a node of higher rank (Coeso
 **Menus.** Deployment in three steps (mode, squad, then the queues you can enter); the shop sells garage expansions (+5 slots, at a rising price).
 
 Demo 1.9.9 uses a new network protocol (the map travels with the squad): everyone in the squad has to update to 1.9.9 to play together.
-
-## Older versions
-
-The notes below describe the old demos as they were released. Demo 1.6 and older still used the old Warhammer 40,000 names and file names (ProjectTrazyn.exe, TrazynServer.exe). In the new versions factions, units and gear have their own The Sun's Darkest Hours names (Vrepighs, Vanguard Armors, Kingship...).
 
 ### What's new in Demo 1.9
 
@@ -319,7 +364,7 @@ The plan: PvP ranking with seasonal content, PvE, PvPvE and asymmetrical PvP eve
 
 Gameplay: a third person shooter in the style of Gears of War / Space Marine 2.
 
-Melee: rock-paper-scissors style. Heavy counters Fast, Fast counters Normal, Normal counters Heavy. Parry has a strict timing but rewards you with a stun.
+Melee: rock-paper-scissors style. Fast counters Heavy (it knocks it off balance), Heavy counters Normal (it interrupts it), Normal counters Fast. Every weapon has its own startup, active and recovery timings. Parry has a strict timing but rewards you with a stun.
 
 Stances: 2h Ranged & 1h Ranged, two 1h Ranged, 1h Ranged & 1h Melee, 2h Melee (two 1h Melee is being considered).
 
